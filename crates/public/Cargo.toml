@@ -1,0 +1,11 @@
+[package]
+name = "edu_system"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+adapter = { workspace = true }
+common = { workspace = true }
+core = { workspace = true }
+
+anyhow = { workspace = true }

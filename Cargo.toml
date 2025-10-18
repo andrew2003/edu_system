@@ -1,0 +1,16 @@
+[workspace]
+resolver = "2"
+
+members = [
+    "crates/adapter",
+    "crates/common",
+    "crates/core",
+    "crates/public",
+]
+
+[workspace.dependencies]
+adapter = { path = "crates/adapter" }
+common = { path = "crates/common" }
+core = { path = "crates/core" }
+
+anyhow = { version = "1.0.100" }
